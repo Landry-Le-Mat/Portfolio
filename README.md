@@ -125,7 +125,7 @@ Python <img src="https://skillicons.dev/icons?i=python" />
 
 # 🎓 Formation & Certifications
 
-## 🎓 Maîtrise en Contrôle de Gestion — ISSSG
+## 🎓 Maîtrise (Bacc+4) en Contrôle de Gestion — ISSSG
 
 📅 **2026**
 
@@ -133,7 +133,7 @@ Python <img src="https://skillicons.dev/icons?i=python" />
 
 Lutte contre le blanchiment de capitaux et le financement du terrorisme
 
-## 🎓 Licence Gestion – Comptabilité & Finance — Rossignol Inside University
+## 🎓 Licence Gestion – Comptabilité & Finance
 
 📅 **2024**
 
